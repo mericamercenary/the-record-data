@@ -1,16 +1,16 @@
 {
   "feed": "the-record-cities",
   "schema_version": 1,
-  "generated_at": "2026-10-29T08:16:08-04:00",
-  "version": "2026-10-29",
+  "generated_at": "2026-11-02T08:20:25-05:00",
+  "version": "2026-11-02",
   "index": {
     "path": "index-294d919328fa.json",
     "sha256": "294d919328faa4c16778ab0a032cc5a658210d409be24fb334f6b69adad81dcc",
     "count": 32350
   },
   "full": {
-    "path": "full-2026-10-29.json",
-    "sha256": "a4024b25ed72a5f0a064b77d5e9407930655b2576622125d2e62274c79a2a21c",
+    "path": "full-2026-11-02.json",
+    "sha256": "74f428c138f1c4a0d3db6523eb4d898500802a1d2203e90d0eb1a558400f4996",
     "count": 12
   },
   "shards": [
@@ -327,5 +327,5 @@
       "count": 205
     }
   ],
-  "validation_report": "INTEGRITY_REPORT-cities-2026-10-29.md"
+  "validation_report": "INTEGRITY_REPORT-cities-2026-11-02.md"
 }

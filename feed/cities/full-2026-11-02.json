@@ -1,11 +1,11 @@
 {
   "bundle": "cities-full",
   "schema_version": 1,
-  "version": "2026-10-29",
-  "generated_at": "2026-10-29T08:16:08-04:00",
+  "version": "2026-11-02",
+  "generated_at": "2026-11-02T08:20:25-05:00",
   "window": {
-    "from": "2026-10-29",
-    "to": "2026-12-28"
+    "from": "2026-11-02",
+    "to": "2027-01-01"
   },
   "cities": [
     {
@@ -18,7 +18,7 @@
         "summary": "The Phoenix City Council is a mayor and eight councilmembers, one for each district, elected on a non-partisan ballot for four-year terms.",
         "source": {
           "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -29,7 +29,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -39,7 +39,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -49,7 +49,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -59,7 +59,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -69,7 +69,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -79,7 +79,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -89,7 +89,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -99,7 +99,7 @@
           "role": null,
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -109,7 +109,7 @@
           "role": "Vice Mayor",
           "source": {
             "url": "https://www.phoenix.gov/administration/mayorcouncil.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -123,17 +123,26 @@
         "sources": [
           {
             "url": "https://www.phoenix.gov/contact-us.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
       "schedule": [],
-      "meetings": [],
+      "meetings": [
+        {
+          "body": "City Council Formal Meeting",
+          "date": "2026-11-04",
+          "time": "2:30 PM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://phoenix.legistar.com/MeetingDetail.aspx?LEGID=2602&GID=485&G=3F9B5896-D56F-4AD3-85AD-A8E5E58DD74C"
+        }
+      ],
       "meetings_source": {
         "name": "Phoenix City Council meetings (Legistar)",
         "url": "https://phoenix.legistar.com/Calendar.aspx",
         "method": "legistar-api",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -155,7 +164,7 @@
         "summary": "Los Angeles has a mayor and a 15-member City Council. Voters elect the mayor, the city attorney, and the controller citywide, and one councilmember in each of 15 districts.",
         "source": {
           "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -166,7 +175,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -176,7 +185,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -186,7 +195,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -196,7 +205,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -206,7 +215,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -216,7 +225,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -226,7 +235,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -236,7 +245,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -246,7 +255,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -256,7 +265,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -266,7 +275,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -276,7 +285,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -286,7 +295,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -296,7 +305,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -306,7 +315,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -316,7 +325,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -326,7 +335,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -336,7 +345,7 @@
           "role": null,
           "source": {
             "url": "https://clerk.lacity.gov/articles/current-elected-officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -350,11 +359,11 @@
         "sources": [
           {
             "url": "https://lacity.gov/government/city-hall-locations",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://clerk.lacity.gov/contact-us",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -365,7 +374,7 @@
           "location": "John Ferraro Council Chambers (Room 340), Los Angeles City Hall",
           "source": {
             "url": "https://clerk.lacity.gov/calendar",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -389,7 +398,7 @@
         "summary": "San Diego has a mayor and a nine-member City Council, one councilmember for each district. The city's page also lists its City Attorney.",
         "source": {
           "url": "https://www.sandiego.gov/citycouncil",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -400,7 +409,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -410,7 +419,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -420,7 +429,7 @@
           "role": "Council President",
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -430,7 +439,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -440,7 +449,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -450,7 +459,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -460,7 +469,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -470,7 +479,7 @@
           "role": "Council President Pro Tem",
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -480,7 +489,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -490,7 +499,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -500,7 +509,7 @@
           "role": null,
           "source": {
             "url": "https://www.sandiego.gov/citycouncil",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -514,11 +523,11 @@
         "sources": [
           {
             "url": "https://www.sandiego.gov/contact",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.sandiego.gov/city-clerk",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -545,7 +554,7 @@
         "name": "San Diego City Council agendas (City Clerk)",
         "url": "https://www.sandiego.gov/city-clerk/officialdocs/council-agendas-minutes-results",
         "method": "onbase-agenda",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -563,7 +572,7 @@
         "summary": "Lake Placid has a mayor/council form of government: voters elect a mayor and four Town Council members to four-year terms, and the council picks one member as vice mayor each year.",
         "source": {
           "url": "https://www.lakeplacidfl.net/201/Elected-Officials",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -574,7 +583,7 @@
           "role": null,
           "source": {
             "url": "https://www.lakeplacidfl.net/directory.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -594,7 +603,7 @@
           "role": null,
           "source": {
             "url": "https://www.lakeplacidfl.net/directory.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -604,7 +613,7 @@
           "role": null,
           "source": {
             "url": "https://www.lakeplacidfl.net/directory.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -614,7 +623,7 @@
           "role": null,
           "source": {
             "url": "https://www.lakeplacidfl.net/directory.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -628,7 +637,7 @@
         "sources": [
           {
             "url": "https://www.lakeplacidfl.net/201/Elected-Officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -639,7 +648,7 @@
           "location": "Council Chambers, Lake Placid Government Center, 1069 U.S. Highway 27 N",
           "source": {
             "url": "https://www.lakeplacidfl.net/201/Elected-Officials",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -731,13 +740,21 @@
           "location": "Event Location",
           "agenda_url": null,
           "details_url": "https://www.lakeplacidfl.net/Calendar.aspx?EID=685"
+        },
+        {
+          "body": "New Years Eve - Holiday - Town Offices Closed",
+          "date": "2026-12-31",
+          "time": "12:00 AM",
+          "location": "Event Location",
+          "agenda_url": null,
+          "details_url": "https://www.lakeplacidfl.net/Calendar.aspx?EID=686"
         }
       ],
       "meetings_source": {
         "name": "Town of Lake Placid calendar",
         "url": "https://www.lakeplacidfl.net/calendar.aspx",
         "method": "civicplus-calendar",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -755,7 +772,7 @@
         "summary": "Chicago has a mayor, a city clerk, a city treasurer, and a 50-member City Council. Voters elect the mayor, the city clerk, and the city treasurer citywide and one alderperson in each of 50 wards.",
         "source": {
           "url": "https://www.chicago.gov/city/en/about/wards.html",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -766,7 +783,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/depts/mayor.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -776,7 +793,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicityclerk.com/about-office-city-clerk/about-clerk-valencia",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -786,7 +803,7 @@
           "role": null,
           "source": {
             "url": "https://chicagocitytreasurer.com/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -796,7 +813,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -806,7 +823,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -816,7 +833,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -826,7 +843,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -836,7 +853,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -846,7 +863,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -856,7 +873,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -866,7 +883,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -876,7 +893,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -886,7 +903,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -896,7 +913,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -906,7 +923,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -916,7 +933,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -926,7 +943,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -936,7 +953,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -946,7 +963,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -956,7 +973,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -966,7 +983,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -976,7 +993,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -986,7 +1003,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -996,7 +1013,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1006,7 +1023,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1016,7 +1033,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1026,7 +1043,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1036,7 +1053,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1046,7 +1063,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1056,7 +1073,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1066,7 +1083,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1076,7 +1093,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1086,7 +1103,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1096,7 +1113,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1106,7 +1123,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1116,7 +1133,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1126,7 +1143,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1136,7 +1153,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1146,7 +1163,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1156,7 +1173,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1166,7 +1183,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1176,7 +1193,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1186,7 +1203,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1196,7 +1213,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1206,7 +1223,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1216,7 +1233,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1226,7 +1243,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1236,7 +1253,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1246,7 +1263,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1256,7 +1273,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1266,7 +1283,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1276,7 +1293,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1286,7 +1303,7 @@
           "role": null,
           "source": {
             "url": "https://www.chicago.gov/city/en/about/wards.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -1300,24 +1317,16 @@
         "sources": [
           {
             "url": "https://www.chicityclerk.com/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.chicago.gov/city/en/depts/311.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
       "schedule": [],
       "meetings": [
-        {
-          "body": "Committee on Budget and Government Operations",
-          "date": "2026-10-29",
-          "time": "9:30 AM",
-          "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
-          "agenda_url": "https://occprodstoragev1.blob.core.usgovcloudapi.net/meetingattachmentspublic/e5732fb9-f11f-4d90-9b3e-e80ad1397aac.pdf",
-          "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=31EFF839-92C9-F111-AAAE-001DD80B58E5"
-        },
         {
           "body": "City Council",
           "date": "2026-11-02",
@@ -1447,6 +1456,14 @@
           "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=86AB53B2-BCCC-F111-A05C-001DD80B58E5"
         },
         {
+          "body": "Committee on Finance",
+          "date": "2026-11-30",
+          "time": "10:30 AM",
+          "location": "City Council Chamber, 2nd Floor, City Hall, 121 North LaSalle Street - Chicago, IL 60602",
+          "agenda_url": null,
+          "details_url": "https://chicityclerkelms.chicago.gov/Meeting/?meetingId=5C971227-8CD4-F111-A05C-001DD80FDA55"
+        },
+        {
           "body": "City Council",
           "date": "2026-12-08",
           "time": "10:00 AM",
@@ -1467,7 +1484,7 @@
         "name": "Chicago City Clerk eLMS meeting list",
         "url": "https://chicityclerkelms.chicago.gov/",
         "method": "chicago-elms",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -1488,7 +1505,7 @@
         "summary": "Bemidji has a mayor and a City Council with one member from each of five wards and one member elected citywide (at-large).",
         "source": {
           "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -1499,7 +1516,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1509,7 +1526,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1519,7 +1536,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1529,7 +1546,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1539,7 +1556,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1549,7 +1566,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1559,7 +1576,7 @@
           "role": null,
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -1573,7 +1590,7 @@
         "sources": [
           {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -1584,7 +1601,7 @@
           "location": "Council Chambers, City Hall, 317 4th Street NW",
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1593,7 +1610,7 @@
           "location": "City Hall",
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1602,7 +1619,7 @@
           "location": "City Hall",
           "source": {
             "url": "https://www.ci.bemidji.mn.us/?SEC=B525106C-5232-4C51-8E91-69A46D10A18C",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -1612,7 +1629,7 @@
           "date": "2026-11-02",
           "time": "6:00 PM",
           "location": "City Hall, 317 4th Street NW, Bemidji",
-          "agenda_url": null,
+          "agenda_url": "https://bemidjimn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=928,plainText=false)",
           "details_url": "https://bemidjimn.portal.civicclerk.com/event/1316/files"
         },
         {
@@ -1732,7 +1749,7 @@
         "name": "Bemidji meeting portal (CivicClerk)",
         "url": "https://bemidjimn.portal.civicclerk.com/",
         "method": "civicclerk",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -1751,7 +1768,7 @@
         "summary": "New York City has a mayor and a 51-member City Council. Voters elect the mayor, the public advocate, and the comptroller citywide, and one Council Member in each of 51 districts.",
         "source": {
           "url": "https://council.nyc.gov/districts/",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -1772,7 +1789,7 @@
           "role": null,
           "source": {
             "url": "https://advocate.nyc.gov/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1782,7 +1799,7 @@
           "role": null,
           "source": {
             "url": "https://comptroller.nyc.gov/about/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1792,7 +1809,7 @@
           "role": null,
           "source": {
             "url": "https://comptroller.nyc.gov/newsroom/nyc-comptroller-levine-and-pension-trustees-announce-robust-13-pension-aggregate-return-for-fiscal-year-2026/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1802,7 +1819,7 @@
           "role": null,
           "source": {
             "url": "https://www.brooklynbp.nyc.gov/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1812,7 +1829,7 @@
           "role": null,
           "source": {
             "url": "https://www.manhattanbp.nyc.gov/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1822,7 +1839,7 @@
           "role": null,
           "source": {
             "url": "https://www.queensbp.nyc.gov/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1832,7 +1849,7 @@
           "role": null,
           "source": {
             "url": "https://www.statenislandusa.com/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1842,7 +1859,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1852,7 +1869,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1862,7 +1879,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1872,7 +1889,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1882,7 +1899,7 @@
           "role": "Council Speaker",
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1892,7 +1909,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1902,7 +1919,7 @@
           "role": "Majority Leader",
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1912,7 +1929,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1922,7 +1939,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1932,7 +1949,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1942,7 +1959,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1952,7 +1969,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1962,7 +1979,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1972,7 +1989,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1982,7 +1999,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -1992,7 +2009,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2002,7 +2019,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2012,7 +2029,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2022,7 +2039,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2032,7 +2049,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2042,7 +2059,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2052,7 +2069,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2062,7 +2079,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2072,7 +2089,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2082,7 +2099,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2092,7 +2109,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2102,7 +2119,7 @@
           "role": "Deputy Speaker",
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2112,7 +2129,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2122,7 +2139,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2132,7 +2149,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2142,7 +2159,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2152,7 +2169,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2162,7 +2179,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2172,7 +2189,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2182,7 +2199,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2192,7 +2209,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2202,7 +2219,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2212,7 +2229,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2222,7 +2239,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2232,7 +2249,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2242,7 +2259,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2252,7 +2269,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2262,7 +2279,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2272,7 +2289,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2282,7 +2299,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2292,7 +2309,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2302,7 +2319,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2312,7 +2329,7 @@
           "role": "Minority Whip",
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2322,7 +2339,7 @@
           "role": "Majority Whip",
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2332,7 +2349,7 @@
           "role": "Minority Leader",
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2342,7 +2359,7 @@
           "role": null,
           "source": {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -2356,80 +2373,16 @@
         "sources": [
           {
             "url": "https://council.nyc.gov/districts/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://advocate.nyc.gov/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
       "schedule": [],
       "meetings": [
-        {
-          "body": "Committee on Small Business",
-          "date": "2026-10-29",
-          "time": "1:00 PM",
-          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Subcommittee on Early Childhood Education.",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1444735&GUID=03265085-703C-43A3-AA9E-260100308466",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1444735&GUID=03265085-703C-43A3-AA9E-260100308466&Options=info|&Search="
-        },
-        {
-          "body": "Subcommittee on Early Childhood Education",
-          "date": "2026-10-29",
-          "time": "1:00 PM",
-          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Small Business",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1444736&GUID=A6C12B16-BF42-4183-A6C6-19D408976949",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1444736&GUID=A6C12B16-BF42-4183-A6C6-19D408976949&Options=info|&Search="
-        },
-        {
-          "body": "Committee on Contracts",
-          "date": "2026-10-29",
-          "time": "2:00 PM",
-          "location": "250 Broadway - 8th Floor - Hearing Room 2",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1455081&GUID=B86CF53E-FDB9-4663-BBB1-D1A3EE039111",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1455081&GUID=B86CF53E-FDB9-4663-BBB1-D1A3EE039111&Options=info|&Search="
-        },
-        {
-          "body": "Committee on Governmental Operations, State & Federal Legislation",
-          "date": "2026-10-30",
-          "time": "1:00 PM",
-          "location": "Council Chambers - City Hall Jointly with the Committee on Public Safety",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1456240&GUID=86D3979D-A320-4152-A6AD-8358CA5B535E",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1456240&GUID=86D3979D-A320-4152-A6AD-8358CA5B535E&Options=info|&Search="
-        },
-        {
-          "body": "Committee on Public Safety",
-          "date": "2026-10-30",
-          "time": "1:00 PM",
-          "location": "Council Chambers - City Hall Jointly with the Committee on Governmental Operations, State & Federal Legislation.",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1456231&GUID=328125E3-8011-4F8F-81CB-E02379F208D9",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1456231&GUID=328125E3-8011-4F8F-81CB-E02379F208D9&Options=info|&Search="
-        },
-        {
-          "body": "Committee on Health",
-          "date": "2026-10-30",
-          "time": null,
-          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Immigration and the Committee on Women and Gender Equity",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1454059&GUID=5CF2F5CA-04A1-4164-945A-27536CAF6EFF",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1454059&GUID=5CF2F5CA-04A1-4164-945A-27536CAF6EFF&Options=info|&Search="
-        },
-        {
-          "body": "Committee on Immigration",
-          "date": "2026-10-30",
-          "time": null,
-          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Health and the Committee on Women and Gender Equity.",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1454055&GUID=E3939B8F-C23F-433F-84DC-834CF188ADE9",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1454055&GUID=E3939B8F-C23F-433F-84DC-834CF188ADE9&Options=info|&Search="
-        },
-        {
-          "body": "Committee on Women and Gender Equity",
-          "date": "2026-10-30",
-          "time": null,
-          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Immigration and the Committee on Health",
-          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1454060&GUID=02F4F8FD-6842-4202-92F9-832BCF5A9CE6",
-          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1454060&GUID=02F4F8FD-6842-4202-92F9-832BCF5A9CE6&Options=info|&Search="
-        },
         {
           "body": "Committee on Sanitation and Solid Waste Management",
           "date": "2026-11-02",
@@ -2455,6 +2408,14 @@
           "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1443476&GUID=C0CBE808-1D3B-4A25-BE87-89C73AE97637&Options=info|&Search="
         },
         {
+          "body": "Committee on Finance",
+          "date": "2026-11-12",
+          "time": "11:00 AM",
+          "location": "250 Broadway - 8th Floor - Hearing Room 1",
+          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1460929&GUID=873E5611-2F8A-468D-BA4E-0DAEF9A780F6",
+          "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460929&GUID=873E5611-2F8A-468D-BA4E-0DAEF9A780F6&Options=info|&Search="
+        },
+        {
           "body": "City Council Stated Meeting",
           "date": "2026-11-12",
           "time": "1:30 PM",
@@ -2465,7 +2426,7 @@
         {
           "body": "Committee on Aging",
           "date": "2026-11-16",
-          "time": "1:00 PM",
+          "time": null,
           "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on General Welfare",
           "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1460126&GUID=138DE5F1-FC6C-4A42-ACCE-5D2AC718D4FF",
           "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460126&GUID=138DE5F1-FC6C-4A42-ACCE-5D2AC718D4FF&Options=info|&Search="
@@ -2473,7 +2434,7 @@
         {
           "body": "Committee on General Welfare",
           "date": "2026-11-16",
-          "time": "1:00 PM",
+          "time": null,
           "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Aging.",
           "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1460127&GUID=C1F21B75-5D52-4A2B-AD90-3C9F9B0A3682",
           "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460127&GUID=C1F21B75-5D52-4A2B-AD90-3C9F9B0A3682&Options=info|&Search="
@@ -2514,7 +2475,7 @@
           "body": "Committee on Finance",
           "date": "2026-11-19",
           "time": "11:00 AM",
-          "location": "250 Broadway - 8th Floor - Hearing Room 1",
+          "location": "Committee Room - City Hall",
           "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1455568&GUID=F1DDA7FE-9DA8-4374-86C7-B1219DF7F609",
           "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1455568&GUID=F1DDA7FE-9DA8-4374-86C7-B1219DF7F609&Options=info|&Search="
         },
@@ -2591,6 +2552,22 @@
           "details_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1456742&GUID=5B815AD2-92C4-49C0-81F5-B8327FE402F0&Options=info|&Search="
         },
         {
+          "body": "Committee on Aging",
+          "date": "2026-12-16",
+          "time": "1:00 PM",
+          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on General Welfare",
+          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1460836&GUID=BAA8B372-6113-476A-A121-988DC3F27B45",
+          "details_url": null
+        },
+        {
+          "body": "Committee on General Welfare",
+          "date": "2026-12-16",
+          "time": "1:00 PM",
+          "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Aging.",
+          "agenda_url": "https://legistar.council.nyc.gov/View.ashx?M=A&ID=1460837&GUID=C1DB3F3B-B065-4CD1-A7C0-978D869B56A4",
+          "details_url": null
+        },
+        {
           "body": "City Council Stated Meeting",
           "date": "2026-12-17",
           "time": "1:30 PM",
@@ -2603,7 +2580,7 @@
         "name": "New York City Council meeting calendar (Legistar)",
         "url": "https://legistar.council.nyc.gov/Calendar.aspx",
         "method": "legistar-web",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -2628,7 +2605,7 @@
         "summary": "Philadelphia has a mayor and a 17-member City Council: 10 members represent districts and 7 are elected citywide (at-large). Voters also elect a city controller.",
         "source": {
           "url": "https://phlcouncil.com/council-members/",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -2639,7 +2616,7 @@
           "role": null,
           "source": {
             "url": "https://www.phila.gov/departments/mayor/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2649,7 +2626,7 @@
           "role": null,
           "source": {
             "url": "https://controller.phila.gov/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2659,7 +2636,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2669,7 +2646,7 @@
           "role": "Council President",
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2679,7 +2656,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2689,7 +2666,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2699,7 +2676,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2709,7 +2686,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2719,7 +2696,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2729,7 +2706,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2739,7 +2716,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2749,7 +2726,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2759,7 +2736,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2769,7 +2746,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2779,7 +2756,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2789,7 +2766,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2799,7 +2776,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2809,7 +2786,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2819,7 +2796,7 @@
           "role": null,
           "source": {
             "url": "https://phlcouncil.com/council-members/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -2833,11 +2810,11 @@
         "sources": [
           {
             "url": "https://phlcouncil.com/stated-meetings/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.phila.gov/departments/mayor/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -2848,25 +2825,89 @@
           "location": "Room 400, City Hall",
           "source": {
             "url": "https://phlcouncil.com/stated-meetings/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
       "meetings": [
         {
-          "body": "CITY COUNCIL",
-          "date": "2026-10-29",
+          "body": "Committee on Streets and Services",
+          "date": "2026-11-06",
           "time": "10:00 AM",
           "location": "Room 400, City Hall",
-          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1454939&GUID=E1FD519F-B0F6-4F13-9F02-95337310E6EC",
-          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1454939&GUID=E1FD519F-B0F6-4F13-9F02-95337310E6EC&Options=info|&Search="
+          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1457597&GUID=E1028051-47CD-4728-91E9-E9A8F744FC03",
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1457597&GUID=E1028051-47CD-4728-91E9-E9A8F744FC03&Options=info|&Search="
+        },
+        {
+          "body": "Committee on Housing, Neighborhood Development and The Homeless",
+          "date": "2026-11-09",
+          "time": "1:00 PM",
+          "location": "Room 400, City Hall",
+          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1460923&GUID=194ED940-B132-4948-89F2-1A2AF5E4B79C",
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1460923&GUID=194ED940-B132-4948-89F2-1A2AF5E4B79C&Options=info|&Search="
+        },
+        {
+          "body": "CITY COUNCIL",
+          "date": "2026-11-12",
+          "time": "10:00 AM",
+          "location": "Room 400, City Hall",
+          "agenda_url": null,
+          "details_url": null
+        },
+        {
+          "body": "Committee on Transportation and Public Utilities",
+          "date": "2026-11-13",
+          "time": "10:00 AM",
+          "location": "Room 400, City Hall",
+          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1460699&GUID=6E157039-1251-4A30-92FD-4BDD7434F849",
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1460699&GUID=6E157039-1251-4A30-92FD-4BDD7434F849&Options=info|&Search="
+        },
+        {
+          "body": "Committee on Legislative Oversight",
+          "date": "2026-11-16",
+          "time": "10:00 AM",
+          "location": "Room 400, City Hall",
+          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1460301&GUID=45B5A1F4-7ED2-4611-AB86-38069D4513E0",
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1460301&GUID=45B5A1F4-7ED2-4611-AB86-38069D4513E0&Options=info|&Search="
+        },
+        {
+          "body": "Committee on Public Health and Human Services",
+          "date": "2026-11-16",
+          "time": "2:00 PM",
+          "location": "Room 400, City Hall",
+          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1460401&GUID=12BABE2E-EA20-4452-B9E3-6C52136B20BA",
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1460401&GUID=12BABE2E-EA20-4452-B9E3-6C52136B20BA&Options=info|&Search="
+        },
+        {
+          "body": "Committee on Rules",
+          "date": "2026-11-17",
+          "time": "10:00 AM",
+          "location": "Room 400, City Hall",
+          "agenda_url": "https://phila.legistar.com/View.ashx?M=A&ID=1460409&GUID=C739C488-D076-409F-8725-96A61D85FEB6",
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1460409&GUID=C739C488-D076-409F-8725-96A61D85FEB6&Options=info|&Search="
+        },
+        {
+          "body": "Committee on the Environment",
+          "date": "2026-11-18",
+          "time": "1:00 PM",
+          "location": "Room 400, City Hall",
+          "agenda_url": null,
+          "details_url": "https://phila.legistar.com/MeetingDetail.aspx?ID=1460926&GUID=D00D09AB-D5ED-4D11-9130-0AEEC8C38A04&Options=info|&Search="
+        },
+        {
+          "body": "CITY COUNCIL",
+          "date": "2026-11-19",
+          "time": "10:00 AM",
+          "location": "Room 400, City Hall",
+          "agenda_url": null,
+          "details_url": null
         }
       ],
       "meetings_source": {
         "name": "Philadelphia City Council calendar (Legistar)",
         "url": "https://phila.legistar.com/Calendar.aspx",
         "method": "legistar-web",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -2886,7 +2927,7 @@
         "summary": "Dallas has a mayor and a City Council with one council member for each of 14 districts. The council's page also lists the city manager, city attorney, and city secretary.",
         "source": {
           "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -2897,7 +2938,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/citymayor/Pages/default.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2907,7 +2948,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2917,7 +2958,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2927,7 +2968,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2937,7 +2978,7 @@
           "role": "Deputy Mayor Pro Tem",
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2947,7 +2988,7 @@
           "role": "Mayor Pro Tem",
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2957,7 +2998,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2967,7 +3008,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2977,7 +3018,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2987,7 +3028,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -2997,7 +3038,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3007,7 +3048,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3017,7 +3058,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3027,7 +3068,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3037,7 +3078,7 @@
           "role": null,
           "source": {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -3051,34 +3092,18 @@
         "sources": [
           {
             "url": "https://dallascityhall.com/government/Pages/city-council.aspx",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
       "schedule": [],
       "meetings": [
         {
-          "body": "Dallas Housing Acquisition and Development Corporation",
-          "date": "2026-10-29",
-          "time": "12:00 PM",
-          "location": "DALLAS CITY HALL, L1FN AUDITORIUM",
-          "agenda_url": "https://cityofdallas.legistar1.com/cityofdallas/meetings/2026/10/4530_A_Dallas_Housing_Acquisition_and_Development_Corporation_26-10-29_Briefing_Agenda.pdf",
-          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4530&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
-        },
-        {
-          "body": "Citizen Homelessness Commission",
-          "date": "2026-10-29",
-          "time": "1:00 PM",
-          "location": "COUNCIL BRIEFING ROOM, 6ES",
-          "agenda_url": "https://cityofdallas.legistar1.com/cityofdallas/meetings/2026/10/4927_A_Citizen_Homelessness_Commission_26-10-29_Briefing_Agenda.pdf",
-          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4927&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
-        },
-        {
           "body": "Parks, Trails, and the Environment Committee",
           "date": "2026-11-02",
           "time": "9:00 AM",
           "location": "COUNCIL CHAMBERS, CITY HALL",
-          "agenda_url": null,
+          "agenda_url": "https://cityofdallas.legistar1.com/cityofdallas/meetings/2026/11/4290_A_Parks%2C_Trails%2C_and_the_Environment_Committee_26-11-02_Briefing_Agenda.pdf",
           "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4290&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
         },
         {
@@ -3090,12 +3115,52 @@
           "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4212&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
         },
         {
+          "body": "Economic Development Committee",
+          "date": "2026-11-02",
+          "time": "1:00 PM",
+          "location": "COUNCIL CHAMBERS, CITY HALL",
+          "agenda_url": null,
+          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4289&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
+        },
+        {
           "body": "Board of Adjustment Full Board Meeting",
           "date": "2026-11-03",
           "time": "9:00 AM",
           "location": "COUNCIL CHAMBERS, 6TH",
           "agenda_url": null,
           "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4697&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
+        },
+        {
+          "body": "Briefing",
+          "date": "2026-11-04",
+          "time": "9:00 AM",
+          "location": "COUNCIL CHAMBERS, CITY HALL",
+          "agenda_url": "https://cityofdallas.legistar1.com/cityofdallas/meetings/2026/11/4351_A_Briefing_26-11-04_Briefing_Agenda.pdf",
+          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4351&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
+        },
+        {
+          "body": "City Plan Commission",
+          "date": "2026-11-05",
+          "time": "9:00 AM",
+          "location": "COUNCIL CHAMBERS, 6TH FLOOR",
+          "agenda_url": null,
+          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4475&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
+        },
+        {
+          "body": "Park and Recreation Board",
+          "date": "2026-11-05",
+          "time": "10:00 AM",
+          "location": "DALLAS CITY HALL, ROOM 6FN",
+          "agenda_url": null,
+          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4191&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
+        },
+        {
+          "body": "Veteran Affairs Commission",
+          "date": "2026-11-05",
+          "time": "12:00 PM",
+          "location": "DALLAS CITY HALL, L1FN ROOM C",
+          "agenda_url": null,
+          "details_url": "https://cityofdallas.legistar.com/MeetingDetail.aspx?LEGID=4941&GID=713&G=FA9AD36F-9FB5-4633-8A99-4487E4A1114C"
         },
         {
           "body": "Veteran Affairs Commission",
@@ -3142,7 +3207,7 @@
         "name": "Dallas City Council and board meetings (Legistar)",
         "url": "https://cityofdallas.legistar.com/Calendar.aspx",
         "method": "legistar-api",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -3164,7 +3229,7 @@
         "summary": "Fort Worth has a mayor and a City Council with council members for districts 2 through 11.",
         "source": {
           "url": "https://www.fortworthtexas.gov/government/districts",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -3175,7 +3240,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/mayor",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3185,7 +3250,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district2",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3195,7 +3260,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district3",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3205,7 +3270,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district4",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3215,7 +3280,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district6",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3225,7 +3290,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district7",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3235,7 +3300,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district8",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3245,7 +3310,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district9",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3255,7 +3320,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district10",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3265,7 +3330,7 @@
           "role": null,
           "source": {
             "url": "https://www.fortworthtexas.gov/government/districts/district11",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -3281,11 +3346,11 @@
         "sources": [
           {
             "url": "https://www.fortworthtexas.gov/government/city-council-meetings",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.fortworthtexas.gov/government/districts/district5",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -3464,7 +3529,7 @@
         "name": "Fort Worth City Council calendar",
         "url": "https://www.fortworthtexas.gov/calendar/city-council",
         "method": "opencities-calendar",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
@@ -3483,7 +3548,7 @@
         "summary": "Houston voters elect a mayor, a city controller, and 16 council members every four years. Eleven council members represent districts and five are elected citywide (at-large).",
         "source": {
           "url": "https://www.houstontx.gov/council/",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -3494,7 +3559,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/mayor/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3504,7 +3569,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/controller/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3514,7 +3579,7 @@
           "role": "Vice Mayor Pro-Tem",
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3524,7 +3589,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3534,7 +3599,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3544,7 +3609,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3554,7 +3619,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3564,7 +3629,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3574,7 +3639,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3584,7 +3649,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3594,7 +3659,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3604,7 +3669,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3614,7 +3679,7 @@
           "role": "Mayor Pro-Tem",
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3624,7 +3689,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3634,7 +3699,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3644,7 +3709,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3654,7 +3719,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3664,7 +3729,7 @@
           "role": null,
           "source": {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -3678,15 +3743,15 @@
         "sources": [
           {
             "url": "https://www.houstontx.gov/council/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.houstontx.gov/contactus/index.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.houstontx.gov/citysec/",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
@@ -3697,7 +3762,7 @@
           "location": "City Council Chamber, City Hall",
           "source": {
             "url": "https://www.houstontx.gov/council/meetingsinfo.html",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -3719,7 +3784,7 @@
         "summary": "San Antonio has a mayor and a City Council with one councilmember for each of 10 districts.",
         "source": {
           "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-          "retrieved": "2026-10-29"
+          "retrieved": "2026-11-02"
         }
       },
       "officials": [
@@ -3730,7 +3795,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3740,7 +3805,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3750,7 +3815,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3760,7 +3825,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3770,7 +3835,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3780,7 +3845,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3790,7 +3855,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3800,7 +3865,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3810,7 +3875,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3820,7 +3885,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         },
         {
@@ -3830,7 +3895,7 @@
           "role": null,
           "source": {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         }
       ],
@@ -3844,64 +3909,16 @@
         "sources": [
           {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council/Contact",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           },
           {
             "url": "https://www.sa.gov/Directory/Departments/Mayor-Council",
-            "retrieved": "2026-10-29"
+            "retrieved": "2026-11-02"
           }
         ]
       },
       "schedule": [],
       "meetings": [
-        {
-          "body": "City Council A Session",
-          "date": "2026-10-29",
-          "time": "9:00 AM",
-          "location": null,
-          "agenda_url": null,
-          "details_url": "https://www.saspeakup.com/SM75145"
-        },
-        {
-          "body": "City Council Meeting",
-          "date": "2026-10-29",
-          "time": "9:00 AM",
-          "location": "114 West Commerce Street, San Antonio, TX",
-          "agenda_url": null,
-          "details_url": "https://www.saspeakup.com/F28726"
-        },
-        {
-          "body": "City of San Antonio Commission on Education Meeting",
-          "date": "2026-10-29",
-          "time": "4:30 PM",
-          "location": null,
-          "agenda_url": null,
-          "details_url": "https://www.saspeakup.com/SC74737"
-        },
-        {
-          "body": "San Antonio Arts Commission",
-          "date": "2026-10-29",
-          "time": "6:00 PM",
-          "location": null,
-          "agenda_url": null,
-          "details_url": "https://www.saspeakup.com/CR16438"
-        },
-        {
-          "body": "Terry Court Park - Ribbon Cutting",
-          "date": "2026-10-31",
-          "time": "10:00 AM",
-          "location": "229 Terry Court, San Antonio, TX",
-          "agenda_url": null,
-          "details_url": "https://www.saspeakup.com/TP6783"
-        },
-        {
-          "body": "Labor Street Park - Ribbon Cutting",
-          "date": "2026-10-31",
-          "time": "12:00 PM",
-          "location": "436 Labor Street, San Antonio, TX",
-          "agenda_url": null,
-          "details_url": "https://www.saspeakup.com/SC6533"
-        },
         {
           "body": "San Antonio Dr. Martin Luther King, Jr. Commission Meeting",
           "date": "2026-11-02",
@@ -3951,12 +3968,36 @@
           "details_url": "https://www.saspeakup.com/KC46678"
         },
         {
+          "body": "Fire Fighters’ and Police Officers’ Civil Service Commission Meeting",
+          "date": "2026-11-04",
+          "time": "9:00 AM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/XV47660"
+        },
+        {
+          "body": "Audit Committee",
+          "date": "2026-11-04",
+          "time": "10:00 AM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/BL44571"
+        },
+        {
           "body": "City Council B Session",
           "date": "2026-11-04",
           "time": "2:00 PM",
           "location": null,
           "agenda_url": null,
           "details_url": "https://www.saspeakup.com/BX31820"
+        },
+        {
+          "body": "Historic and Design Review Commission (HDRC)",
+          "date": "2026-11-04",
+          "time": "3:00 PM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/CR17385"
         },
         {
           "body": "Preservation in Action: Historic & Design Review Commission",
@@ -3983,6 +4024,14 @@
           "details_url": "https://www.saspeakup.com/MS68027"
         },
         {
+          "body": "Building Standards Board",
+          "date": "2026-11-05",
+          "time": "9:00 AM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/QM52624"
+        },
+        {
           "body": "City Council A Session",
           "date": "2026-11-05",
           "time": "9:00 AM",
@@ -3997,6 +4046,14 @@
           "location": null,
           "agenda_url": null,
           "details_url": "https://www.saspeakup.com/CU11002"
+        },
+        {
+          "body": "San Antonio Arts Commission: Arts Funding Committee",
+          "date": "2026-11-05",
+          "time": "2:30 PM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/DH12884"
         },
         {
           "body": "Renters' Solutions Subcommittee of the Housing Commission",
@@ -4039,6 +4096,14 @@
           "details_url": "https://www.saspeakup.com/FX4202"
         },
         {
+          "body": "Arbitration Hearing",
+          "date": "2026-11-12",
+          "time": "9:00 AM",
+          "location": null,
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/PN81160"
+        },
+        {
           "body": "INFO. SESSION #2 (Virtual): 0% Interest Rate Loan Program FY 2027",
           "date": "2026-11-12",
           "time": "10:00 AM",
@@ -4053,6 +4118,22 @@
           "location": null,
           "agenda_url": null,
           "details_url": "https://www.saspeakup.com/U57157"
+        },
+        {
+          "body": "Terry Court Park - Ribbon Cutting - Rescheduled",
+          "date": "2026-11-14",
+          "time": "10:00 AM",
+          "location": "229 Terry Court, San Antonio, TX",
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/TP6783"
+        },
+        {
+          "body": "Labor Street Park - Ribbon Cutting - Rescheduled",
+          "date": "2026-11-14",
+          "time": "12:00 PM",
+          "location": "436 Labor Street, San Antonio, TX",
+          "agenda_url": null,
+          "details_url": "https://www.saspeakup.com/SC6533"
         },
         {
           "body": "[Virtual] Rental Housing Provider 101: A Landlord's Guide",
@@ -4099,7 +4180,7 @@
         "name": "San Antonio SASpeakUp public meetings calendar",
         "url": "https://www.sa.gov/Government/Agendas",
         "method": "saspeakup-calendar",
-        "fetched_at": "2026-10-29T08:16:08-04:00"
+        "fetched_at": "2026-11-02T08:20:25-05:00"
       },
       "meetings_note": null,
       "official_hosts": [
