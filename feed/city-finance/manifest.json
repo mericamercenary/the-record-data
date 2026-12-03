@@ -1,0 +1,21 @@
+{
+  "schema_version": "city-finance-v1",
+  "as_of": "2026-12-03T15:07:10-05:00",
+  "fy_list": [
+    2022,
+    2023,
+    2024
+  ],
+  "unit_count": 19372,
+  "shard_count": 27289,
+  "index_sha256": "1a65aa0e1d07eb01e99ad5952dec84d3d59aef779f5179a9600d21b3f05b8a2f",
+  "peers_sha256": {
+    "2022": "f633a40bb4111d3615f35a93d59a2d3ebd61656fbfd2035cb63dd8bc196833fa",
+    "2023": "5d04776a050c6b3c416a5c60dbf843a498d545ad4e9518cf1f5c8f1b3c014cb6",
+    "2024": "03596de133aabbe9dec81b5050cac8307c812631f07c5a6ef567c750763c7749"
+  },
+  "crosswalk_sha256": "a87b1c87286898ff3384e55868b55c2e7bc998005f07b303a7578ac38f0e48a5",
+  "integrity_report_path": "integrity/INTEGRITY_REPORT_CITY_FINANCE-2026-12-03-r7.md",
+  "integrity_report_sha256": "3362d6badf5e993822ab9eb5cf82bcb64f1161caefd11ce6433712c682a447ec",
+  "user_agent": "TheRecord-Ingest/1.0 (civic record app; +https://github.com/mericamercenary/the-record-mobile)"
+}
